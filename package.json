@@ -1,15 +1,20 @@
 {
-  "name": "soundifyspotify",
+  "name": "soundify-tests",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "jest",
+    "test:unit": "jest testes/unitario",
+    "test:integration": "jest testes/integracao",
+    "coverage": "jest --coverage"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "author": "Luan Caetano",
+  "license": "MIT",
+  "description": "Unit and integration test suite for Soundify, a music-streaming domain model, written with Jest.",
   "devDependencies": {
     "jest": "^30.0.3"
+  },
+  "dependencies": {
+    "fuse.js": "^7.5.0"
   }
 }
